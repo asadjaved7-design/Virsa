@@ -64,7 +64,38 @@ const products = [
   }
 ];
 
-// Promotional Video Reel Campaigns (3-Scene Interactive Commercial Films)
+// Hero Interactive Lookbook Switcher Data
+const heroLooks = [
+  {
+    badge: "EXECUTIVE EDIT • LOOK 01",
+    image: "model-dress-pant.jpg",
+    fallback: "image_e44f0635.jpg",
+    productId: 6,
+    category: "FORMAL SLIP-ONS",
+    title: "The Minimalist Monk Mule",
+    price: "PKR 10,800"
+  },
+  {
+    badge: "BOARDROOM SUITING • LOOK 02",
+    image: "image_e44f0635.jpg",
+    fallback: "model-dress-pant.jpg",
+    productId: 3,
+    category: "FORMAL SLIP-ONS",
+    title: "Sovereign Tassel Slip-On",
+    price: "PKR 11,500"
+  },
+  {
+    badge: "HERITAGE SERIES • LOOK 03",
+    image: "asad-javed.jpg.png",
+    fallback: "f21a1bcc-940f-4e60-95a8-0ed0fb5fdf70.webp",
+    productId: 1,
+    category: "PESHAWARI CHAPPAL",
+    title: "Khyber Heritage Peshawari",
+    price: "PKR 8,500"
+  }
+];
+
+// Promotional Video Reel Campaigns
 const promoFilms = [
   {
     scenes: [
@@ -155,6 +186,7 @@ const promoFilms = [
 let cart = [];
 let selectedProduct = null;
 let selectedSize = "41";
+let activeHeroProductId = 6;
 
 let activeFilmIndex = 0;
 let activeSceneIndex = 0;
@@ -167,6 +199,9 @@ const navLinks = document.getElementById("navLinks");
 const themeToggle = document.getElementById("themeToggle");
 const themeIcon = document.getElementById("themeIcon");
 const themeLabel = document.getElementById("themeLabel");
+
+const cinematicScrollBar = document.getElementById("cinematicScrollBar");
+const cinemaBgLayer = document.getElementById("cinemaBgLayer");
 
 const productGrid = document.getElementById("productGrid");
 const filterBtns = document.querySelectorAll(".filter-btn");
@@ -191,7 +226,65 @@ window.addEventListener("load", () => {
   }, 850);
 });
 
-// 2. Scroll-Triggered Reveal Animations
+// 2. Cinematic Scroll Progress & Ambient Hero Parallax
+window.addEventListener("scroll", () => {
+  const scrollY = window.scrollY;
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = docHeight > 0 ? Math.min(100, Math.max(0, (scrollY / docHeight) * 100)) : 0;
+
+  if (cinematicScrollBar) {
+    cinematicScrollBar.style.width = `${progress}%`;
+  }
+
+  if (cinemaBgLayer && scrollY < 900) {
+    cinemaBgLayer.style.setProperty("--scroll-parallax", `${scrollY * 0.16}px`);
+  }
+
+  navbar.classList.toggle("scrolled", scrollY > 40);
+}, { passive: true });
+
+// 3. Hero Interactive Campaign Look Switcher
+const lookTabs = document.querySelectorAll(".look-tab");
+const heroMainImage = document.getElementById("heroMainImage");
+const heroStageBadge = document.getElementById("heroStageBadge");
+const heroProdCat = document.getElementById("heroProdCat");
+const heroProdTitle = document.getElementById("heroProdTitle");
+const heroProdPrice = document.getElementById("heroProdPrice");
+const heroQuickShopBtn = document.getElementById("heroQuickShopBtn");
+
+lookTabs.forEach((tab) => {
+  tab.addEventListener("click", () => {
+    const idx = Number(tab.dataset.look);
+    const look = heroLooks[idx];
+    if (!look) return;
+
+    lookTabs.forEach((t) => t.classList.remove("active"));
+    tab.classList.add("active");
+
+    heroMainImage.style.opacity = "0.35";
+    setTimeout(() => {
+      heroMainImage.src = look.image;
+      heroMainImage.onerror = function () {
+        this.src = look.fallback;
+      };
+      heroMainImage.style.opacity = "1";
+    }, 150);
+
+    heroStageBadge.textContent = look.badge;
+    heroProdCat.textContent = look.category;
+    heroProdTitle.textContent = look.title;
+    heroProdPrice.textContent = look.price;
+    activeHeroProductId = look.productId;
+  });
+});
+
+if (heroQuickShopBtn) {
+  heroQuickShopBtn.addEventListener("click", () => {
+    openProductModal(activeHeroProductId);
+  });
+}
+
+// 4. Scroll-Triggered Reveal Animations
 const revealObserver = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
@@ -208,12 +301,7 @@ document
   .querySelectorAll(".reveal-up, .reveal-left, .reveal-right, .reveal-scale")
   .forEach((el) => revealObserver.observe(el));
 
-// 3. Subtle Navbar Shrink on Scroll
-window.addEventListener("scroll", () => {
-  navbar.classList.toggle("scrolled", window.scrollY > 40);
-});
-
-// 4. Theme Switcher (Light & Dark Mode)
+// 5. Theme Switcher (Light & Dark Mode)
 function applyTheme(theme) {
   htmlEl.setAttribute("data-theme", theme);
   localStorage.setItem("virsa-theme", theme);
@@ -238,7 +326,7 @@ function formatPKR(amount) {
   return `PKR ${amount.toLocaleString("en-PK")}`;
 }
 
-// 5. Render Floating Shelf Product Cards
+// 6. Render Floating Shelf Product Cards
 function renderProducts(filter = "all") {
   const filtered =
     filter === "all"
@@ -276,7 +364,7 @@ filterBtns.forEach((btn) => {
   });
 });
 
-// 6. Interactive Promotional Cinema Player Logic
+// 7. Interactive Promotional Cinema Player Logic
 window.openPromoPlayer = function (filmIndex) {
   activeFilmIndex = filmIndex;
   activeSceneIndex = 0;
@@ -346,7 +434,7 @@ promoPlayerModal.addEventListener("click", (e) => {
   if (e.target === promoPlayerModal) closePromoPlayer();
 });
 
-// 7. Quick View / Size Modal
+// 8. Quick View / Size Modal
 window.openProductModal = function (id) {
   selectedProduct = products.find((p) => p.id === id);
   if (!selectedProduct) return;
@@ -473,7 +561,6 @@ document.getElementById("newsletterForm").addEventListener("submit", (e) => {
   showToast("Welcome to the Virsa Private Circle");
 });
 
-// Mobile Menu Toggle & Auto-Close on Link Tap
 document.getElementById("mobileMenuBtn").addEventListener("click", () => {
   navLinks.classList.toggle("active");
 });

@@ -3,13 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>VIRSA — Where Every Step Tells A Story</title>
+  <title>VIRSA — Flagship Luxury Footwear Store</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+
+  <!-- Cinematic Scroll Progress Line -->
+  <div class="cinematic-scroll-track" aria-hidden="true">
+    <div class="cinematic-scroll-bar" id="cinematicScrollBar"></div>
+  </div>
 
   <!-- Luxury Silk Curtain Preloader -->
   <div class="luxury-preloader" id="preloader">
@@ -22,7 +27,7 @@
 
   <!-- Top Announcement Bar -->
   <div class="announcement-bar">
-    <span>COMPLIMENTARY NATIONWIDE SHIPPING ABOVE PKR 8,000 • CASH ON DELIVERY</span>
+    <span>COMPLIMENTARY NATIONWIDE SHIPPING ABOVE PKR 8,000 • OPEN-PARCEL CASH ON DELIVERY</span>
   </div>
 
   <!-- Navigation -->
@@ -34,15 +39,14 @@
       </a>
 
       <nav class="nav-links" id="navLinks">
-        <a href="#collection">The Rack</a>
+        <a href="#collection">Shop The Rack</a>
         <a href="#campaigns">Campaign Ads</a>
         <a href="#reels">Promo Reels</a>
         <a href="#craft">Craftsmanship</a>
-        <a href="#boutique">The Flagship</a>
+        <a href="#boutique">Flagship</a>
       </nav>
 
       <div class="nav-actions">
-        <!-- Light / Dark Theme Toggle Button -->
         <button class="theme-toggle" id="themeToggle" aria-label="Toggle Light and Dark Theme" title="Switch Theme">
           <span class="theme-icon" id="themeIcon">☾</span>
           <span class="theme-label" id="themeLabel">DARK</span>
@@ -62,53 +66,107 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-content reveal-up">
-        <p class="eyebrow">FLAGSHIP CAMPAIGN • HANDCRAFTED LEATHER</p>
-        <h1 class="hero-title">WHERE EVERY STEP TELLS A STORY.</h1>
-        <p class="hero-desc">
-          Tailored for executive boardrooms and festive heritage. Discover how our full-grain Peshawari chappals, monk straps, and Italian-last slip-ons elevate bespoke dress pants and traditional attire.
-        </p>
-        <div class="hero-cta-group">
-          <a href="#collection" class="btn btn-primary btn-shimmer">Explore The Rack</a>
-          <a href="https://wa.me/923134388228?text=Assalam-o-Alaikum%20VIRSA!%20I%20saw%20your%20campaign%20and%20want%20to%20order%20from%20your%20luxury%20footwear%20collection." target="_blank" rel="noopener" class="btn btn-outline">Order on WhatsApp</a>
+  <!-- CINEMATIC STOREFRONT HERO BANNER -->
+  <section class="hero-cinema" id="heroCinema">
+    <!-- Multi-Layered Ambient Cinematic Gradients -->
+    <div class="cinema-bg-layer" id="cinemaBgLayer"></div>
+    <div class="cinema-orb orb-gold"></div>
+    <div class="cinema-orb orb-espresso"></div>
+    <div class="cinema-grid-lines" aria-hidden="true"></div>
+
+    <div class="container hero-cinema-grid">
+      <!-- Left: High-Contrast Luxury Storefront Merchandising -->
+      <div class="hero-cinema-copy reveal-up">
+        <div class="drop-pill">
+          <span class="pulse-dot"></span>
+          <span>2026 FLAGSHIP DROP • LIMITED HANDCRAFTED BATCH</span>
         </div>
-        <div class="hero-metrics">
-          <div>
-            <strong>100%</strong>
-            <span>Full-Grain Cowhide</span>
+
+        <h1 class="hero-cinema-title">
+          CRAFTED FOR <span class="gold-gradient-text">AUTHORITY.</span><br />
+          BUILT FOR EVERY STEP.
+        </h1>
+
+        <p class="hero-cinema-sub">
+          Full-grain cowhide Peshawari chappals, Italian-last monk straps, and evening slip-ons engineered for executive suiting and festive wear.
+        </p>
+
+        <!-- Direct E-Commerce Conversion Buttons -->
+        <div class="hero-cta-group">
+          <a href="#collection" class="btn btn-gold btn-shimmer">SHOP COLLECTION</a>
+          <a href="https://wa.me/923134388228?text=Assalam-o-Alaikum%20VIRSA!%20I%20want%20to%20order%20from%20your%20Flagship%20Collection." target="_blank" rel="noopener" class="btn btn-glass-whatsapp">
+            ORDER ON WHATSAPP
+          </a>
+        </div>
+
+        <!-- Interactive Lookbook Switcher Pills (Transforms Hero Product Live) -->
+        <div class="hero-look-switcher">
+          <span class="switcher-heading">FEATURED CAMPAIGN LOOKS:</span>
+          <div class="look-tabs" id="heroLookTabs">
+            <button type="button" class="look-tab active" data-look="0">01 • Executive Monk</button>
+            <button type="button" class="look-tab" data-look="1">02 • Sovereign Slip-On</button>
+            <button type="button" class="look-tab" data-look="2">03 • Khyber Heritage</button>
           </div>
-          <div>
-            <strong>Bespoke Fit</strong>
-            <span>Dress &amp; Festive Cuts</span>
+        </div>
+
+        <!-- Storefront Trust Counters -->
+        <div class="hero-store-stats">
+          <div class="stat-pill">
+            <strong>PKR 7,400+</strong>
+            <span>Direct Atelier Pricing</span>
           </div>
-          <div>
-            <strong>18K+</strong>
-            <span>Verified Gentlemen</span>
+          <div class="stat-pill">
+            <strong>Open Parcel</strong>
+            <span>Inspect Before Paying</span>
+          </div>
+          <div class="stat-pill">
+            <strong>4.9 ★ (18K+)</strong>
+            <span>Verified Orders</span>
           </div>
         </div>
       </div>
 
-      <!-- Architectural Showcase Card featuring Campaign Ambassador -->
-      <div class="hero-showcase reveal-scale">
-        <div class="arch-frame">
-          <div class="spotlight-glow"></div>
-          <img
-            src="model-dress-pant.jpg"
-            onerror="this.src='image_e44f0635.jpg'"
-            alt="Asad Javed wearing Virsa Luxury Espresso Monk-Strap Shoes with Charcoal Dress Pants"
-            class="hero-shoe-img float-gentle"
-          />
-          <div class="floating-shelf-bar">
-            <span class="bracket left"></span>
-            <span class="shelf-label">ASAD JAVED • CAMPAIGN AMBASSADOR</span>
-            <span class="bracket right"></span>
+      <!-- Right: Cinematic Campaign Stage & Floating Shop Card -->
+      <div class="hero-cinema-stage reveal-scale">
+        <div class="stage-aura"></div>
+
+        <div class="cinema-showcase-frame">
+          <div class="frame-top-strip">
+            <span class="frame-tag" id="heroStageBadge">EXECUTIVE EDIT • LOOK 01</span>
+            <span class="frame-live">IN STOCK</span>
+          </div>
+
+          <div class="cinema-portrait-box">
+            <img
+              id="heroMainImage"
+              src="model-dress-pant.jpg"
+              onerror="this.src='image_e44f0635.jpg'"
+              alt="Asad Javed Flagship Campaign Look"
+              class="hero-portrait-img"
+            />
+            <div class="portrait-vignette"></div>
+          </div>
+
+          <!-- Floating E-Commerce Quick-Buy Product Card inside Hero -->
+          <div class="hero-floating-product">
+            <div class="fp-meta">
+              <span class="fp-kicker" id="heroProdCat">FORMAL SLIP-ONS</span>
+              <h3 id="heroProdTitle">The Minimalist Monk Mule</h3>
+              <p class="fp-price" id="heroProdPrice">PKR 10,800</p>
+            </div>
+            <button type="button" class="fp-buy-btn btn-shimmer" id="heroQuickShopBtn">
+              QUICK BUY
+            </button>
           </div>
         </div>
       </div>
     </div>
+
+    <!-- Bottom Cinematic Scroll Cue -->
+    <a href="#collection" class="scroll-cue" aria-label="Scroll to Footwear Rack">
+      <span>SCROLL THE RACK</span>
+      <div class="scroll-cue-line"></div>
+    </a>
   </section>
 
   <!-- Architectural Divider / Motto Strip -->
@@ -129,7 +187,6 @@
           <h2 class="section-title">The Virsa Footwear Gallery</h2>
         </div>
 
-        <!-- Category Filters -->
         <div class="filter-bar" role="tablist">
           <button class="filter-btn active" data-filter="all">All Racks</button>
           <button class="filter-btn" data-filter="peshawari">Peshawari</button>
@@ -163,7 +220,6 @@
         </div>
       </div>
 
-      <!-- 4 High-Converting Graphic Social Ad Posters -->
       <div class="ads-grid">
         <article class="ad-poster-card reveal-up" style="--delay: 0.05s;">
           <div class="ad-visual">
@@ -453,7 +509,6 @@
       </div>
     </div>
 
-    <!-- Website Creator & Luxury Web Development CTA Banner -->
     <div class="container creator-cta-bar">
       <div class="creator-credit">
         <span class="creator-badge">BESPOKE DIGITAL ARCHITECTURE</span>
