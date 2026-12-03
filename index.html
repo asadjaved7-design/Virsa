@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VIRSA — Where Every Step Tells A Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Luxury Silk Curtain Preloader -->
+  <div class="luxury-preloader" id="preloader">
+    <div class="preloader-inner">
+      <span class="preloader-urdu">ورثہ</span>
+      <span class="preloader-title">VIRSA</span>
+      <div class="preloader-line"></div>
+    </div>
+  </div>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <span>COMPLIMENTARY NATIONWIDE SHIPPING ON ORDERS ABOVE PKR 8,000 • CASH ON DELIVERY</span>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand-logo">
+        <span class="logo-main">VIRSA</span>
+        <span class="logo-sub">ورثہ • HERITAGE FOOTWEAR</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#collection">The Rack</a>
+        <a href="#campaigns">Campaign Ads</a>
+        <a href="#reels">Promo Reels</a>
+        <a href="#craft">Craftsmanship</a>
+        <a href="#boutique">The Flagship</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Light / Dark Theme Toggle Button -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Light and Dark Theme" title="Switch Theme">
+          <span class="theme-icon" id="themeIcon">☾</span>
+          <span class="theme-label" id="themeLabel">DARK</span>
+        </button>
+
+        <button class="cart-trigger" id="cartTrigger" aria-label="Open Shopping Bag">
+          <span>BAG</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content reveal-up">
+        <p class="eyebrow">FLAGSHIP CAMPAIGN • HANDCRAFTED LEATHER</p>
+        <h1 class="hero-title">WHERE EVERY STEP TELLS A STORY.</h1>
+        <p class="hero-desc">
+          Tailored for executive boardrooms and festive heritage. Discover how our full-grain Peshawari chappals, monk straps, and Italian-last slip-ons elevate bespoke dress pants and traditional attire.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#collection" class="btn btn-primary btn-shimmer">Explore The Rack</a>
+          <a href="https://wa.me/923134388228?text=Assalam-o-Alaikum%20VIRSA!%20I%20saw%20your%20campaign%20and%20want%20to%20order%20from%20your%20luxury%20footwear%20collection." target="_blank" rel="noopener" class="btn btn-outline">Order on WhatsApp</a>
+        </div>
+        <div class="hero-metrics">
+          <div>
+            <strong>100%</strong>
+            <span>Full-Grain Cowhide</span>
+          </div>
+          <div>
+            <strong>Bespoke Fit</strong>
+            <span>Dress &amp; Festive Cuts</span>
+          </div>
+          <div>
+            <strong>18K+</strong>
+            <span>Verified Gentlemen</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Architectural Showcase Card featuring Campaign Ambassador -->
+      <div class="hero-showcase reveal-scale">
+        <div class="arch-frame">
+          <div class="spotlight-glow"></div>
+          <img
+            src="model-dress-pant.jpg"
+            onerror="this.src='image_e44f0635.jpg'"
+            alt="Asad Javed wearing Virsa Luxury Espresso Monk-Strap Shoes with Charcoal Dress Pants"
+            class="hero-shoe-img float-gentle"
+          />
+          <div class="floating-shelf-bar">
+            <span class="bracket left"></span>
+            <span class="shelf-label">ASAD JAVED • CAMPAIGN AMBASSADOR</span>
+            <span class="bracket right"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Architectural Divider / Motto Strip -->
+  <section class="motto-banner">
+    <div class="container motto-inner">
+      <span class="motto-urdu">ہر قدم ایک داستان</span>
+      <span class="motto-dot">•</span>
+      <span class="motto-eng">MINIMALIST FORM. TIMELESS HERITAGE.</span>
+    </div>
+  </section>
+
+  <!-- Floating Rack Product Showcase -->
+  <section class="collection-section" id="collection">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div>
+          <p class="eyebrow">CURATED WALL RACKS</p>
+          <h2 class="section-title">The Virsa Footwear Gallery</h2>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar" role="tablist">
+          <button class="filter-btn active" data-filter="all">All Racks</button>
+          <button class="filter-btn" data-filter="peshawari">Peshawari</button>
+          <button class="filter-btn" data-filter="sandals">Leather Sandals</button>
+          <button class="filter-btn" data-filter="slipons">Formal Slip-Ons</button>
+        </div>
+      </div>
+
+      <div class="rack-grid" id="productGrid">
+        <!-- Rendered dynamically via script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Luxury Social Media Ads & Editorial Poster Designs Section -->
+  <section class="campaigns-section" id="campaigns">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div>
+          <p class="eyebrow">OFFICIAL CAMPAIGN LOOKBOOK &amp; AD DESIGNS</p>
+          <h2 class="section-title">Styled For Authority &amp; Presence</h2>
+        </div>
+        <div class="social-handle-card">
+          <div class="handle-badge">
+            <img src="PROFILE PIC.jpg" alt="Asad Javed Brand Ambassador" class="ambassador-avatar" />
+            <div>
+              <strong>Asad Javed × VIRSA <span class="verified-inline">✓</span></strong>
+              <small>Lead Brand Ambassador • 4.9 ★ Client Rating</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 High-Converting Graphic Social Ad Posters -->
+      <div class="ads-grid">
+        <!-- Ad 1: Full-Body Dress Pant & Monk Strap Editorial Poster -->
+        <article class="ad-poster-card reveal-up" style="--delay: 0.05s;">
+          <div class="ad-visual">
+            <img src="model-dress-pant.jpg" onerror="this.src='image_e44f0635.jpg'" alt="Tailored Charcoal Dress Pants with Espresso Monk-Strap Shoes" />
+            <div class="ad-badge-top">SPONSORED • EXECUTIVE EDIT</div>
+            <div class="ad-graphic-frame">
+              <span class="ad-kicker">BESPOKE TAILORING × VIRSA</span>
+              <h3>COMMAND EVERY ROOM</h3>
+              <p>Charcoal Dress Trousers paired with Hand-Burnished Espresso Monk Straps.</p>
+              <div class="ad-cta-row">
+                <button class="ad-shop-trigger" onclick="openProductModal(6)">Shop The Shoe • PKR 10,800</button>
+              </div>
+            </div>
+          </div>
+          <div class="ad-footer-bar">
+            <span><strong>@virsa.footwear</strong> • Sponsored Ad</span>
+            <a href="https://wa.me/923134388228?text=Assalam-o-Alaikum%20VIRSA!%20I%20want%20to%20order%20The%20Minimalist%20Monk%20Mule%20from%20your%20Executive%20Edit%20ad." target="_blank" rel="noopener">Order Now →</a>
+          </div>
+        </article>
+
+        <!-- Ad 2: Navy Three-Piece Suit & Sovereign Tassel Slip-On -->
+        <article class="ad-poster-card reveal-up" style="--delay: 0.15s;">
+          <div class="ad-visual">
+            <img src="image_e44f0635.jpg" alt="Navy Suit Styling with Sovereign Tassel Slip-On" />
+            <div class="ad-badge-top">INSTAGRAM AD • BOARDROOM</div>
+            <div class="ad-graphic-frame">
+              <span class="ad-kicker">SARTORIAL EXCELLENCE</span>
+              <h3>THE SOVEREIGN SLIP-ON</h3>
+              <p>Sculpted on a tapered European last for sharp navy &amp; charcoal suiting.</p>
+              <div class="ad-cta-row">
+                <button class="ad-shop-trigger" onclick="openProductModal(3)">Shop The Shoe • PKR 11,500</button>
+              </div>
+            </div>
+          </div>
+          <div class="ad-footer-bar">
+            <span><strong>@asadjaved</strong> • Campaign Look 02</span>
+            <a href="https://wa.me/923134388228?text=Assalam-o-Alaikum%20VIRSA!%20I%20want%20to%20order%20the%20Sovereign%20Tassel%20Slip-On%20featured%20by%20Asad%20Javed." target="_blank" rel="noopener">Order Now →</a>
+          </div>
+        </article>
+
+        <!-- Ad 3: Charcoal Waistcoat & Shalwar Kameez with Khyber Peshawari -->
+        <article class="ad-poster-card reveal-up" style="--delay: 0.25s;">
+          <div class="ad-visual">
+            <img src="asad-javed.jpg.png" alt="Charcoal Waistcoat with Khyber Heritage Peshawari" />
+            <div class="ad-badge-top">HERITAGE DROP • JUMMAH &amp; FESTIVE</div>
+            <div class="ad-graphic-frame">
+              <span class="ad-kicker">TIMELESS PAKISTANI CRAFT</span>
+              <h3>KHYBER OBSIDIAN EDITION</h3>
+              <p>Full-grain hand-stitched Peshawari chappal built for all-day prestige.</p>
+              <div class="ad-cta-row">
+                <button class="ad-shop-trigger" onclick="openProductModal(1)">Shop The Shoe • PKR 8,500</button>
+              </div>
+            </div>
+          </div>
+          <div class="ad-footer-bar">
+            <span><strong>@virsa.footwear</strong> • Heritage Series</span>
+            <a href="https://wa.me/923134388228?text=Assalam-o-Alaikum%20VIRSA!%20I%20want%20to%20order%20the%20Khyber%20Heritage%20Peshawari." target="_blank" rel="noopener">Order Now →</a>
+          </div>
+        </article>
+
+        <!-- Ad 4: Black Festive Waistcoat & Zardoz Black Peshawari -->
+        <article class="ad-poster-card reveal-up" style="--delay: 0.35s;">
+          <div class="ad-visual">
+            <img src="f21a1bcc-940f-4e60-95a8-0ed0fb5fdf70.webp" alt="Black Waistcoat Styling with Zardoz Black Peshawari" />
+            <div class="ad-badge-top">LIMITED BATCH • WEDDING EDIT</div>
+            <div class="ad-graphic-frame">
+              <span class="ad-kicker">EVENING FORMAL</span>
+              <h3>ZARDOZ MATTE BLACK</h3>
+              <p>Reinforced toe caps and memory-foam cushioning for wedding festivities.</p>
+              <div class="ad-cta-row">
+                <button class="ad-shop-trigger" onclick="openProductModal(5)">Shop The Shoe • PKR 9,200</button>
+              </div>
+            </div>
+          </div>
+          <div class="ad-footer-bar">
+            <span><strong>@asadjaved</strong> • Festive Capsule</span>
+            <a href="https://wa.me/923134388228?text=Assalam-o-Alaikum%20VIRSA!%20I%20want%20to%20order%20the%20Zardoz%20Black%20Peshawari." target="_blank" rel="noopener">Order Now →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promotional Video Reels & Influencer Showcase Section -->
+  <section class="reels-section" id="reels">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div>
+          <p class="eyebrow">PROMOTIONAL CAMPAIGN REELS • 9:16 CINEMA</p>
+          <h2 class="section-title">Watch The Craft In Motion</h2>
+        </div>
+        <p class="section-subtitle">
+          Tap any promotional reel to watch our 3-scene lookbook film with model styling and close-up leather craftsmanship.
+        </p>
+      </div>
+
+      <div class="reels-grid">
+        <!-- Promotional Video 1 -->
+        <div class="reel-card reveal-up" style="--delay: 0.08s;" onclick="openPromoPlayer(0)">
+          <img src="model-dress-pant.jpg" onerror="this.src='image_e44f0635.jpg'" alt="Promo Film 01: Dress Pant & Leather Footwear Styling" />
+          <div class="reel-top-bar">
+            <span class="reel-pill">PROMO FILM • 0:30</span>
+            <span class="reel-views">▶ 48.2K Views</span>
+          </div>
+          <div class="reel-center-play">
+            <span class="play-triangle">▶</span>
+          </div>
+          <div class="reel-bottom-info">
+            <span class="reel-tag">LOOKBOOK FILM 01</span>
+            <h4>Tailored Dress Pants &amp; Espresso Monk Straps</h4>
+            <p>Featuring Asad Javed inside the Virsa Flagship Gallery</p>
+          </div>
+        </div>
+
+        <!-- Promotional Video 2 -->
+        <div class="reel-card reveal-up" style="--delay: 0.18s;" onclick="openPromoPlayer(1)">
+          <img src="asad-javed.jpg.png" alt="Promo Film 02: Heritage Peshawari Craftsmanship" />
+          <div class="reel-top-bar">
+            <span class="reel-pill">HERITAGE REEL • 0:24</span>
+            <span class="reel-views">▶ 62.9K Views</span>
+          </div>
+          <div class="reel-center-play">
+            <span class="play-triangle">▶</span>
+          </div>
+          <div class="reel-bottom-info">
+            <span class="reel-tag">LOOKBOOK FILM 02</span>
+            <h4>From Raw Hide To Royal Step</h4>
+            <p>Hand-stitched Khyber Peshawari with Charcoal Waistcoat</p>
+          </div>
+        </div>
+
+        <!-- Promotional Video 3 -->
+        <div class="reel-card reveal-up" style="--delay: 0.28s;" onclick="openPromoPlayer(2)">
+          <img src="f21a1bcc-940f-4e60-95a8-0ed0fb5fdf70.webp" alt="Promo Film 03: Festive & Executive Drop" />
+          <div class="reel-top-bar">
+            <span class="reel-pill">COMMERCIAL AD • 0:20</span>
+            <span class="reel-views">▶ 39.4K Views</span>
+          </div>
+          <div class="reel-center-play">
+            <span class="play-triangle">▶</span>
+          </div>
+          <div class="reel-bottom-info">
+            <span class="reel-tag">LOOKBOOK FILM 03</span>
+            <h4>Evening Elegance: Zardoz &amp; Sovereign</h4>
+            <p>Open-parcel COD delivery &amp; 7-day doorstep exchange</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust Guarantees Strip -->
+      <div class="trust-strip reveal-up">
+        <div class="trust-item">
+          <strong>Cash on Delivery</strong>
+          <span>Nationwide Express Dispatch</span>
+        </div>
+        <div class="trust-item">
+          <strong>Open-Parcel Check</strong>
+          <span>Inspect Craftsmanship Before Paying</span>
+        </div>
+        <div class="trust-item">
+          <strong>7-Day Size Exchange</strong>
+          <span>Hassle-Free Doorstep Swap</span>
+        </div>
+        <div class="trust-item">
+          <strong>1-Year Stitching Warranty</strong>
+          <span>Guaranteed Artisanal Durability</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craftsmanship & Palette Section -->
+  <section class="craft-section" id="craft">
+    <div class="container craft-grid">
+      <div class="craft-visual reveal-left">
+        <div class="concrete-panel">
+          <span class="panel-tag">VIRSA ATELIER</span>
+          <h3>Architectural Precision Meets Traditional Leatherwork</h3>
+          <p>
+            Every pair on our floating shelves is built over seasoned wooden lasts, hand-stitched for durability, and finished in deep espresso, saddle tan, and obsidian black.
+          </p>
+          <div class="swatch-row">
+            <div class="swatch">
+              <span class="swatch-circle" style="background:#181818;"></span>
+              <small>Obsidian</small>
+            </div>
+            <div class="swatch">
+              <span class="swatch-circle" style="background:#3E2723;"></span>
+              <small>Espresso</small>
+            </div>
+            <div class="swatch">
+              <span class="swatch-circle" style="background:#8D5B3C;"></span>
+              <small>Saddle Tan</small>
+            </div>
+            <div class="swatch">
+              <span class="swatch-circle" style="background:#8E8C88;"></span>
+              <small>Slate Stone</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="craft-features reveal-right">
+        <div class="feature-item">
+          <span class="feature-num">01</span>
+          <div>
+            <h4>Supple Full-Grain Leather</h4>
+            <p>Selected hides treated with natural waxes that develop a rich, personal patina with every mile.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">02</span>
+          <div>
+            <h4>Cushioned Ergonomic Footbeds</h4>
+            <p>High-density memory foam layered beneath breathable leather linings for effortless all-day wear.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">03</span>
+          <div>
+            <h4>Hand-Finished Anti-Slip Soles</h4>
+            <p>Precision-stitched leather and crepe outsoles engineered for balanced traction and silent stride.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flagship Experience Section -->
+  <section class="boutique-section" id="boutique">
+    <div class="container boutique-box reveal-up">
+      <div class="boutique-info">
+        <p class="eyebrow">THE EXPERIENCE</p>
+        <h2>Step Into The Virsa Flagship</h2>
+        <p>
+          Designed as a serene gallery of warm porcelain floors, matte black steel racks, and plush espresso lounge seating—our showroom invites you to experience craftsmanship up close.
+        </p>
+        <ul class="boutique-details">
+          <li><strong>Hours:</strong> Monday – Sunday | 11:00 AM – 10:30 PM</li>
+          <li><strong>Bespoke Sizing:</strong> Complimentary in-store foot measurement &amp; custom fit</li>
+          <li><strong>Direct WhatsApp Orders:</strong> <a href="https://wa.me/923134388228" target="_blank" rel="noopener" class="inline-link">+92 313 4388228</a></li>
+        </ul>
+      </div>
+      <div class="boutique-card">
+        <div class="mirror-frame">
+          <p class="mirror-quote">“WHERE EVERY STEP TELLS A STORY”</p>
+          <span class="mirror-caption">VIRSA FLAGSHIP GALLERY</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="heritage">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="brand-logo footer-logo">
+          <span class="logo-main">VIRSA</span>
+          <span class="logo-sub">ورثہ • HERITAGE FOOTWEAR</span>
+        </a>
+        <p class="footer-tagline">
+          Crafting contemporary Pakistani footwear rooted in timeless heritage.
+        </p>
+      </div>
+
+      <div>
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#collection">Signature Peshawari</a></li>
+          <li><a href="#collection">Handcrafted Sandals</a></li>
+          <li><a href="#collection">Executive Slip-Ons</a></li>
+          <li><a href="#campaigns">Campaign Lookbook</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Client Care</h4>
+        <ul>
+          <li><a href="#boutique">Size &amp; Fit Guide</a></li>
+          <li><a href="#reels">7-Day Easy Exchange</a></li>
+          <li><a href="#craft">Leather Care Instructions</a></li>
+          <li><a href="https://wa.me/923134388228" target="_blank" rel="noopener">Order via WhatsApp</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Private Access</h4>
+        <p class="newsletter-text">Receive early invitations to limited small-batch leather drops.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit">JOIN</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Website Creator & Luxury Web Development CTA Banner -->
+    <div class="container creator-cta-bar">
+      <div class="creator-credit">
+        <span class="creator-badge">BESPOKE DIGITAL ARCHITECTURE</span>
+        <p>
+          Designed &amp; Developed by <strong>Muhammad Asad Javed</strong>
+        </p>
+      </div>
+      <div class="creator-contact">
+        <span>Want to order a luxury website for your business?</span>
+        <a href="https://wa.me/923134388228?text=Hello%20Muhammad%20Asad%20Javed!%20I%20saw%20the%20VIRSA%20website%20and%20would%20like%20to%20order%20a%20luxury%20website%20for%20my%20business." target="_blank" rel="noopener" class="creator-cta-btn btn-shimmer">
+          Contact: +92 313 4388228
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 VIRSA Footwear. All rights reserved.</p>
+      <p>Crafted by <strong>Muhammad Asad Javed</strong> • <a href="tel:+923134388228" class="footer-phone">+92 313 4388228</a></p>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom-Right WhatsApp Order Button -->
+  <a
+    href="https://wa.me/923134388228?text=Assalam-o-Alaikum%20VIRSA!%20I%20want%20to%20place%20an%20order."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener"
+    aria-label="Order on WhatsApp"
+  >
+    <span class="whatsapp-pulse"></span>
+    <svg viewBox="0 0 32 32" width="24" height="24" fill="currentColor" aria-hidden="true">
+      <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.458 1.71 6.398L3.1 29.02l6.8-1.784a12.74 12.74 0 0 0 6.104 1.556h.006c7.058 0 12.798-5.74 12.798-12.8 0-3.42-1.332-6.636-3.75-9.054A12.716 12.716 0 0 0 16.004 3.2zm0 23.43h-.004a10.61 10.61 0 0 1-5.408-1.48l-.388-.23-4.034 1.058 1.076-3.932-.252-.402a10.585 10.585 0 0 1-1.624-5.646c0-5.862 4.77-10.632 10.636-10.632 2.84 0 5.51 1.106 7.516 3.114a10.562 10.562 0 0 1 3.114 7.52c0 5.864-4.77 10.632-10.632 10.632zm5.832-7.964c-.32-.16-1.892-.934-2.186-1.04-.294-.106-.508-.16-.72.16-.214.32-.826 1.04-1.014 1.254-.186.214-.374.24-.694.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.894-1.778-2.214-.186-.32-.02-.494.14-.652.144-.144.32-.374.48-.56.16-.186.214-.32.32-.534.106-.214.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.214 0-.56.08-.854.4-.294.32-1.12 1.094-1.12 2.668 0 1.574 1.146 3.094 1.306 3.308.16.214 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.614-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.52-.08-.134-.294-.214-.614-.374z"/>
+    </svg>
+    <span class="whatsapp-text">Order on WhatsApp</span>
+  </a>
+
+  <!-- Interactive Promotional Cinema Player Modal -->
+  <div class="modal-backdrop" id="promoPlayerModal">
+    <div class="promo-cinema-card">
+      <button class="modal-close cinema-close" id="closePromoModal" aria-label="Close Reel Player">&times;</button>
+
+      <div class="cinema-progress-bars" id="cinemaBars">
+        <div class="c-bar"><span class="c-fill" id="cFill0"></span></div>
+        <div class="c-bar"><span class="c-fill" id="cFill1"></span></div>
+        <div class="c-bar"><span class="c-fill" id="cFill2"></span></div>
+      </div>
+
+      <div class="cinema-stage">
+        <img id="cinemaImg" src="" alt="Virsa Promotional Campaign Scene" class="cinema-ken-burns" />
+        <div class="cinema-gradient"></div>
+
+        <div class="cinema-header-tag">
+          <img src="PROFILE PIC.jpg" alt="Asad Javed" />
+          <div>
+            <strong>@virsa.footwear × Asad Javed</strong>
+            <span id="cinemaSceneBadge">SCENE 01 / 03</span>
+          </div>
+        </div>
+
+        <div class="cinema-caption-box">
+          <span class="eyebrow" id="cinemaKicker">CAMPAIGN FILM</span>
+          <h3 id="cinemaHeadline">Headline</h3>
+          <p id="cinemaSubline">Subtitle</p>
+          <div class="cinema-actions">
+            <button class="btn btn-whatsapp" id="cinemaOrderBtn">ORDER FEATURED SHOE</button>
+            <button class="btn btn-outline cinema-next-btn" id="cinemaNextBtn">NEXT SCENE →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick View / Size Modal -->
+  <div class="modal-backdrop" id="productModal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal" aria-label="Close Modal">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-img-wrap">
+          <img id="modalImg" src="" alt="" />
+        </div>
+        <div class="modal-details">
+          <span class="eyebrow" id="modalCategory">CATEGORY</span>
+          <h3 id="modalTitle">Product Title</h3>
+          <p class="modal-price" id="modalPrice">PKR 0</p>
+          <p class="modal-desc" id="modalDesc">Description</p>
+
+          <div class="size-selector">
+            <label>SELECT SIZE (EU / PK)</label>
+            <div class="size-options" id="sizeOptions">
+              <button type="button" class="size-btn">40</button>
+              <button type="button" class="size-btn active">41</button>
+              <button type="button" class="size-btn">42</button>
+              <button type="button" class="size-btn">43</button>
+              <button type="button" class="size-btn">44</button>
+            </div>
+          </div>
+
+          <div class="modal-btn-stack">
+            <button class="btn btn-primary full-width btn-shimmer" id="modalAddToCart">ADD TO SHOPPING BAG</button>
+            <button class="btn btn-whatsapp full-width" id="modalDirectWhatsApp">ORDER DIRECTLY ON WHATSAPP</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Out Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-header">
+      <h3>YOUR BAG</h3>
+      <button class="modal-close" id="closeCart">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartItems">
+      <p class="empty-bag">Your Virsa bag is currently empty.</p>
+    </div>
+    <div class="drawer-footer">
+      <div class="subtotal-row">
+        <span>SUBTOTAL</span>
+        <strong id="cartSubtotal">PKR 0</strong>
+      </div>
+      <button class="btn btn-whatsapp full-width" id="checkoutBtn">COMPLETE ORDER ON WHATSAPP</button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">Added to your Virsa bag</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
