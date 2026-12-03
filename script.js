@@ -163,6 +163,7 @@ let cinemaTimer = null;
 const htmlEl = document.documentElement;
 const preloader = document.getElementById("preloader");
 const navbar = document.getElementById("navbar");
+const navLinks = document.getElementById("navLinks");
 const themeToggle = document.getElementById("themeToggle");
 const themeIcon = document.getElementById("themeIcon");
 const themeLabel = document.getElementById("themeLabel");
@@ -190,7 +191,7 @@ window.addEventListener("load", () => {
   }, 850);
 });
 
-// 2. Scroll-Triggered Reveal Animations (IntersectionObserver)
+// 2. Scroll-Triggered Reveal Animations
 const revealObserver = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
@@ -200,7 +201,7 @@ const revealObserver = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.12 }
+  { threshold: 0.08 }
 );
 
 document
@@ -233,12 +234,11 @@ themeToggle.addEventListener("click", () => {
   applyTheme(current === "light" ? "dark" : "light");
 });
 
-// Format PKR Currency
 function formatPKR(amount) {
   return `PKR ${amount.toLocaleString("en-PK")}`;
 }
 
-// 5. Render Floating Shelf Product Cards with Staggered Transitions
+// 5. Render Floating Shelf Product Cards
 function renderProducts(filter = "all") {
   const filtered =
     filter === "all"
@@ -268,7 +268,6 @@ function renderProducts(filter = "all") {
     .join("");
 }
 
-// Filter Button Logic
 filterBtns.forEach((btn) => {
   btn.addEventListener("click", () => {
     filterBtns.forEach((b) => b.classList.remove("active"));
@@ -296,7 +295,6 @@ function renderCinemaScene() {
     this.src = scene.fallback;
   };
 
-  // Restart Ken Burns motion
   cinemaImg.classList.remove("cinema-ken-burns");
   void cinemaImg.offsetWidth;
   cinemaImg.classList.add("cinema-ken-burns");
@@ -311,7 +309,6 @@ function renderCinemaScene() {
     openProductModal(scene.productId);
   };
 
-  // Progress bar animation across 3 scenes
   for (let i = 0; i < 3; i++) {
     const fill = document.getElementById(`cFill${i}`);
     fill.style.transition = "none";
@@ -372,7 +369,6 @@ productModal.addEventListener("click", (e) => {
   if (e.target === productModal) productModal.classList.remove("open");
 });
 
-// Size Selection
 document.querySelectorAll(".size-btn").forEach((btn) => {
   btn.addEventListener("click", () => {
     document.querySelectorAll(".size-btn").forEach((b) => b.classList.remove("active"));
@@ -381,7 +377,6 @@ document.querySelectorAll(".size-btn").forEach((btn) => {
   });
 });
 
-// Add to Cart from Modal
 document.getElementById("modalAddToCart").addEventListener("click", () => {
   if (!selectedProduct) return;
 
@@ -408,14 +403,12 @@ document.getElementById("modalAddToCart").addEventListener("click", () => {
   showToast(`${selectedProduct.name} (Size ${selectedSize}) added to bag`);
 });
 
-// Direct Order on WhatsApp from Modal
 document.getElementById("modalDirectWhatsApp").addEventListener("click", () => {
   if (!selectedProduct) return;
   const msg = `Assalam-o-Alaikum VIRSA! I would like to order:\n• Product: ${selectedProduct.name}\n• Size: EU ${selectedSize}\n• Price: ${formatPKR(selectedProduct.price)}`;
   window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank");
 });
 
-// Update Shopping Bag Drawer
 function updateCartUI() {
   const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
   const totalAmount = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
@@ -450,7 +443,6 @@ window.removeCartItem = function (index) {
   updateCartUI();
 };
 
-// Drawer Controls
 function toggleCart(open) {
   cartDrawer.classList.toggle("open", open);
   cartBackdrop.classList.toggle("open", open);
@@ -460,7 +452,6 @@ cartTrigger.addEventListener("click", () => toggleCart(true));
 closeCart.addEventListener("click", () => toggleCart(false));
 cartBackdrop.addEventListener("click", () => toggleCart(false));
 
-// Complete Bag Order on WhatsApp
 document.getElementById("checkoutBtn").addEventListener("click", () => {
   if (cart.length === 0) {
     showToast("Add a pair from the rack first");
@@ -482,12 +473,17 @@ document.getElementById("newsletterForm").addEventListener("submit", (e) => {
   showToast("Welcome to the Virsa Private Circle");
 });
 
-// Mobile Menu Toggle
+// Mobile Menu Toggle & Auto-Close on Link Tap
 document.getElementById("mobileMenuBtn").addEventListener("click", () => {
-  document.getElementById("navLinks").classList.toggle("active");
+  navLinks.classList.toggle("active");
 });
 
-// Toast Helper
+navLinks.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+  });
+});
+
 function showToast(message) {
   toast.textContent = message;
   toast.classList.add("show");
@@ -496,5 +492,4 @@ function showToast(message) {
   }, 2800);
 }
 
-// Initialize Rack
 renderProducts();

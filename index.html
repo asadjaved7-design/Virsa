@@ -2,7 +2,7 @@
 <html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <title>VIRSA — Where Every Step Tells A Story</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,7 +22,7 @@
 
   <!-- Top Announcement Bar -->
   <div class="announcement-bar">
-    <span>COMPLIMENTARY NATIONWIDE SHIPPING ON ORDERS ABOVE PKR 8,000 • CASH ON DELIVERY</span>
+    <span>COMPLIMENTARY NATIONWIDE SHIPPING ABOVE PKR 8,000 • CASH ON DELIVERY</span>
   </div>
 
   <!-- Navigation -->
@@ -54,6 +54,7 @@
         </button>
 
         <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+          <span></span>
           <span></span>
           <span></span>
         </button>
@@ -164,7 +165,6 @@
 
       <!-- 4 High-Converting Graphic Social Ad Posters -->
       <div class="ads-grid">
-        <!-- Ad 1: Full-Body Dress Pant & Monk Strap Editorial Poster -->
         <article class="ad-poster-card reveal-up" style="--delay: 0.05s;">
           <div class="ad-visual">
             <img src="model-dress-pant.jpg" onerror="this.src='image_e44f0635.jpg'" alt="Tailored Charcoal Dress Pants with Espresso Monk-Strap Shoes" />
@@ -184,7 +184,6 @@
           </div>
         </article>
 
-        <!-- Ad 2: Navy Three-Piece Suit & Sovereign Tassel Slip-On -->
         <article class="ad-poster-card reveal-up" style="--delay: 0.15s;">
           <div class="ad-visual">
             <img src="image_e44f0635.jpg" alt="Navy Suit Styling with Sovereign Tassel Slip-On" />
@@ -204,7 +203,6 @@
           </div>
         </article>
 
-        <!-- Ad 3: Charcoal Waistcoat & Shalwar Kameez with Khyber Peshawari -->
         <article class="ad-poster-card reveal-up" style="--delay: 0.25s;">
           <div class="ad-visual">
             <img src="asad-javed.jpg.png" alt="Charcoal Waistcoat with Khyber Heritage Peshawari" />
@@ -224,7 +222,6 @@
           </div>
         </article>
 
-        <!-- Ad 4: Black Festive Waistcoat & Zardoz Black Peshawari -->
         <article class="ad-poster-card reveal-up" style="--delay: 0.35s;">
           <div class="ad-visual">
             <img src="f21a1bcc-940f-4e60-95a8-0ed0fb5fdf70.webp" alt="Black Waistcoat Styling with Zardoz Black Peshawari" />
@@ -261,7 +258,6 @@
       </div>
 
       <div class="reels-grid">
-        <!-- Promotional Video 1 -->
         <div class="reel-card reveal-up" style="--delay: 0.08s;" onclick="openPromoPlayer(0)">
           <img src="model-dress-pant.jpg" onerror="this.src='image_e44f0635.jpg'" alt="Promo Film 01: Dress Pant & Leather Footwear Styling" />
           <div class="reel-top-bar">
@@ -278,7 +274,6 @@
           </div>
         </div>
 
-        <!-- Promotional Video 2 -->
         <div class="reel-card reveal-up" style="--delay: 0.18s;" onclick="openPromoPlayer(1)">
           <img src="asad-javed.jpg.png" alt="Promo Film 02: Heritage Peshawari Craftsmanship" />
           <div class="reel-top-bar">
@@ -295,7 +290,6 @@
           </div>
         </div>
 
-        <!-- Promotional Video 3 -->
         <div class="reel-card reveal-up" style="--delay: 0.28s;" onclick="openPromoPlayer(2)">
           <img src="f21a1bcc-940f-4e60-95a8-0ed0fb5fdf70.webp" alt="Promo Film 03: Festive & Executive Drop" />
           <div class="reel-top-bar">
@@ -490,7 +484,7 @@
     aria-label="Order on WhatsApp"
   >
     <span class="whatsapp-pulse"></span>
-    <svg viewBox="0 0 32 32" width="24" height="24" fill="currentColor" aria-hidden="true">
+    <svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor" aria-hidden="true">
       <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.458 1.71 6.398L3.1 29.02l6.8-1.784a12.74 12.74 0 0 0 6.104 1.556h.006c7.058 0 12.798-5.74 12.798-12.8 0-3.42-1.332-6.636-3.75-9.054A12.716 12.716 0 0 0 16.004 3.2zm0 23.43h-.004a10.61 10.61 0 0 1-5.408-1.48l-.388-.23-4.034 1.058 1.076-3.932-.252-.402a10.585 10.585 0 0 1-1.624-5.646c0-5.862 4.77-10.632 10.636-10.632 2.84 0 5.51 1.106 7.516 3.114a10.562 10.562 0 0 1 3.114 7.52c0 5.864-4.77 10.632-10.632 10.632zm5.832-7.964c-.32-.16-1.892-.934-2.186-1.04-.294-.106-.508-.16-.72.16-.214.32-.826 1.04-1.014 1.254-.186.214-.374.24-.694.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.894-1.778-2.214-.186-.32-.02-.494.14-.652.144-.144.32-.374.48-.56.16-.186.214-.32.32-.534.106-.214.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.214 0-.56.08-.854.4-.294.32-1.12 1.094-1.12 2.668 0 1.574 1.146 3.094 1.306 3.308.16.214 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.614-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.52-.08-.134-.294-.214-.614-.374z"/>
     </svg>
     <span class="whatsapp-text">Order on WhatsApp</span>
